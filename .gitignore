@@ -1,21 +1,5 @@
-# Virtual environment
-venv/
 .venv/
-
-# Python cache
+venv/
 __pycache__/
-*.py[cod]
-*$py.class
-
-# Django
+*.pyc
 db.sqlite3
-*.log
-local_settings.py
-media/
-staticfiles/
-
-# IDE / OS
-.vscode/
-.idea/
-.DS_Store
-Thumbs.db
